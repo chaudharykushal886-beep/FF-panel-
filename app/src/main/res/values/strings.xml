@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Zone Apex</string>
+    <string name="nav_lobby">Lobby</string>
+    <string name="nav_armory">Armory</string>
+    <string name="nav_squad">Squad</string>
+    <string name="nav_trainer">Trainer</string>
+    <string name="empty_scores_title">No Training Sessions Yet</string>
+    <string name="empty_scores_desc">Complete a Flick Tap, Reaction, or Precision Drag drill to record your personal bests.</string>
+</resources>

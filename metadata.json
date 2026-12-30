@@ -1,0 +1,6 @@
+{
+  "name": "Zone Apex",
+  "description": "Lightweight high-graphics Battleground & Classic Squad shooter game featuring 10 weapons, gun skins, gloo walls, vehicles, aim lock, custom rooms, team codes, and aim trainer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
